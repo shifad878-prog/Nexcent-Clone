@@ -1,0 +1,12 @@
+:root {
+    --primary-colors:#4CAF4F;
+    --secondary-color:#263238;
+
+}
+
+.logo-color {
+    color: var(--secondary-color);
+}
+.bg-green {
+    background-color: var(--primary-colors) !important;
+}
