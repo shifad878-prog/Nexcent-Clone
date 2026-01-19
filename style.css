@@ -10,3 +10,18 @@
 .bg-green {
     background-color: var(--primary-colors) !important;
 }
+.bg-grey {
+    background-color:#F5F7FA;
+}
+.color-green {
+    color: var(--primary-colors);
+}
+.h1-color {
+    color: var(--secondary-color);
+}
+.h1-green {
+    color: var(--primary-colors);
+}
+.bg-color {
+    background-color: var(--secondary-color);
+}
